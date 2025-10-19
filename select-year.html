@@ -1,0 +1,152 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            background: url('images/img.1.jpeg') no-repeat center center fixed;  
+            background-size: cover; 
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Header Section */
+        .header {
+            background-color: #001f3f; /* Navy Blue */
+            color: white;
+            padding: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .header marquee {
+            font-size: 22px;
+            color: #ffc107;
+            font-weight: bold;
+        }
+
+        /* Main Heading */
+        .heading {
+            background-color: #001f3f;
+            color: white;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* Year Box Styles */
+        .year-box { 
+            margin: 20px auto; 
+            padding: 15px; 
+            width: 280px; 
+            border: 2px solid #007bff; 
+            cursor: pointer; 
+            background-color: #ffffff;
+            color: #007bff;
+            font-weight: bold;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .year-box:hover {
+            background-color: #007bff;
+            color: white;
+        }
+
+        select { 
+            width: 100%; 
+            padding: 10px; 
+            margin-top: 10px; 
+            border: 1px solid #007bff;
+            border-radius: 5px;
+            background-color: #f8f9fa;
+            color: #333;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        select:hover {
+            background-color: #e9ecef;
+        }
+
+        /* Responsiveness */
+        @media (max-width: 600px) {
+            .year-box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with Marquee for College Name and Link -->
+    <div class="header">
+        <marquee behavior="scroll" direction="left" scrollamount="8">
+            <a href="https://newsatarapoly.in/" target="_blank" style="color: #ffc107; text-decoration: none;">New Satara College of Engineering and Management (Poly) Korti Pandharpur | Visit Our Website</a>
+        </marquee>
+    </div>
+
+    <!-- Main Heading -->
+    <div class="heading">Select Year and Branch</div>  
+
+    <!-- Department and Year Selection -->
+    <div class="container">
+        <div class="year-box">
+            First Year
+            <select id="first-year" onchange="navigateToSubjects(this.value)">
+                <option value="">Select Branch</option>
+                <option value="computer-engineering1.html?year=first&branch=computer">Computer Engineering</option>
+                <option value="if-1.html?year=first&branch=it">Information Technology</option>
+                <option value="civil-engineering1.html?year=first&branch=civil">Civil Engineering</option>
+                
+            </select>
+        </div>
+        
+        <div class="year-box">
+            Second Year
+            <select id="second-year" onchange="navigateToSubjects(this.value)">
+                <option value="">Select Branch</option>
+                <option value="computer-engineering2.html?year=second&branch=computer">Computer Engineering</option>
+                <option value="if-2.html?year=second&branch=it">Information Technology</option>
+                <option value="civil-engineering2.html?year=second&branch=civil">Civil Engineering</option>
+                
+            </select>
+        </div>
+        
+        <div class="year-box">
+            Third Year
+            <select id="third-year" onchange="navigateToSubjects(this.value)">
+                <option value="">Select Branch</option>
+                <option value="computer-engineering3.html?year=third&branch=computer">Computer Engineering</option>
+                <option value="if-3.html?year=third&branch=it">Information Technology</option>
+                <option value="civil-engineering3.html?year=third&branch=civil">Civil Engineering</option>
+               
+            </select>
+        </div>
+    </div>
+
+    <script>
+        function navigateToSubjects(value) {
+            if (value) {
+                console.log("Redirecting to:", value); // Debugging
+                window.location.href = value;
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+
+

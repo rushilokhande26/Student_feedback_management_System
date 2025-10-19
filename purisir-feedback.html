@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Feedback - Puri Sir</title>
+    <link rel="stylesheet" href="puri-feedback.css"> <!-- External CSS -->
+</head>
+<body>
+    <div class="container">
+        <h1>Fifth Sem Computer Engineering</h1>
+        <h2>Teacher Feedback - Puri Sir</h2>
+        <form action="http://127.0.0.1:5000/" method="POST">
+            <label>Student Name:</label>
+            <input type="text" name="student_name" required>
+
+            <label>Branch:</label>
+            <input type="text" name="branch" required>
+
+            <label>Semester:</label>
+            <input type="text" name="semester" required>
+
+            <input type="hidden" name="teacher" value="Puri Sir">
+
+            <label>Subject:</label>
+            <input type="text" name="subject" required>
+
+            <label>1. Syllabus Covered (%):</label>
+            <input type="number" name="syllabus_covered" min="0" max="100" required>
+
+            <label>2. Confidence of Faculty:</label><br>
+            <input type="radio" name="confidence" value="Very Low"> Very Low
+            <input type="radio" name="confidence" value="Low"> Low
+            <input type="radio" name="confidence" value="Average"> Average
+            <input type="radio" name="confidence" value="High"> High
+            <input type="radio" name="confidence" value="Very High"> Very High
+
+            <label>3. Are you satisfied with the teaching method?</label><br>
+            <input type="radio" name="teaching_satisfaction" value="Yes"> Yes
+            <input type="radio" name="teaching_satisfaction" value="No"> No
+
+            <label>4. Number of Practicals Conducted:</label>
+            <input type="number" name="practicals_count" min="0" required>
+
+            <label>5. Practice Test Conducted?</label><br>
+            <input type="radio" name="practice_test" value="Yes"> Yes
+            <input type="radio" name="practice_test" value="No"> No
+
+            <label>6. Assignment/Homework Given?</label><br>
+            <input type="radio" name="assignments" value="Yes"> Yes
+            <input type="radio" name="assignments" value="No"> No
+
+            <label>7. Overall Rating:</label><br>
+            <input type="radio" name="overall_rating" value="Poor"> Poor
+            <input type="radio" name="overall_rating" value="Average"> Average
+            <input type="radio" name="overall_rating" value="Good"> Good
+            <input type="radio" name="overall_rating" value="Excellent"> Excellent
+
+            <label>8. Any Suggestions:</label>
+            <textarea name="suggestions" rows="3" placeholder="Write your suggestions here..."></textarea>
+
+            <label>9. Notes Provided?</label><br>
+            <input type="radio" name="notes_provided" value="Yes"> Yes
+            <input type="radio" name="notes_provided" value="No"> No
+
+            <label>10. Use of Teaching Aids:</label><br>
+            <input type="checkbox" name="teaching_aids[]" value="Blackboard/Chalk"> Blackboard/Chalk<br>
+            <input type="checkbox" name="teaching_aids[]" value="Projector"> Projector<br>
+            <input type="checkbox" name="teaching_aids[]" value="Smart Screen"> Smart Screen<br>
+            <input type="checkbox" name="teaching_aids[]" value="Others"> Others<br>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+</body>
+</html>

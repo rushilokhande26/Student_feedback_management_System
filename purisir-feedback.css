@@ -1,0 +1,97 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #eaf3fc; /* Light sky background */
+    padding: 40px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 35px 45px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #1d3557; /* Navy blue border */
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1d3557; /* Navy blue */
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #2c3e50; /* Rich grey */
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #b0bec5;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: all 0.3s ease-in-out;
+    background-color: #f0f8ff;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+    border-color: #457b9d; /* Sky Blue */
+    background-color: #ffffff;
+    outline: none;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+    margin-top: 10px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 20px;
+    width: 100%;
+    background-color: #1d3557;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0d1e36;
+}
+
+/* Optional Table Style if used */
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+table td {
+    padding: 8px 0;
+    font-size: 15px;
+    color: #333;
+}
